@@ -16,6 +16,6 @@ if orders:
     print("\nReceipt saved successfully.")
 
 else:
-    print("\n No items ordered.ō")
+    print("\n No items ordered.")
     
     
